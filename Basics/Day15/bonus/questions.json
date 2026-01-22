@@ -1,0 +1,5 @@
+[{"question_text" : "What are dolphins?","options" : ["Amphibians", "Fish", "Mammals", "Birds"],
+"correct_answer" : 3 },
+{"question_text" : "What occupies most of the Earth? ","options" : ["Land", "Water"],
+"correct_answer" : 2 }
+]
